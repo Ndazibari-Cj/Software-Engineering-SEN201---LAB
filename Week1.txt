@@ -1,0 +1,8 @@
+What is software Engineeering ?
+    Software engineering is the systematic process of designing, developing, testing, 
+    and maintaining computer programs to solve real-life problems.
+    It applies engineering principles and structured methods to ensure that the software created is
+    reliable, efficient, and meets the needs of users. 
+    In simple terms, it is the discipline that deals with building software in an organized and professional way,
+    just as civil engineers carefully plan and construct buildings, software engineers plan and construct software systems.
+
